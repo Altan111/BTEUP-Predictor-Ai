@@ -1,0 +1,5 @@
+{
+  "name": "BTEUP Exam Predictor AI",
+  "description": "Advanced AI exam prediction engine for BTEUP Diploma students. Predicts high-probability questions and topics based on historical data patterns.",
+  "requestFramePermissions": []
+}
